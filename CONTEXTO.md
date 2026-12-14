@@ -1,6 +1,6 @@
 # CONTEXTO · SlotNova
 
-> **Versión actual: 2.0.0** · Última actualización: 31 de octubre de 2026 · Por: Claude (Opus 5.5, Claude Code) con Santiago Sarmiento.
+> **Versión actual: 2.0.0** · Última actualización: 14 de diciembre de 2026 · Por: Claude (Opus 5.5, Claude Code) con Santiago Sarmiento.
 > Fuente única de verdad del proyecto. Si eres una persona nueva u otra IA (Claude, Gemini, Codex, Copilot…), lee este archivo completo antes de tocar nada.
 
 ---
@@ -47,6 +47,11 @@ Aplicación web para el **reto Gnosoft** de la **Hackathon Colombia 5.0 Cúcuta*
 
 ## 3. Registro de cambios
 
+### 2.0.0 (sin cambios de código) · 14 de diciembre de 2026 · Claude (Opus 5.5) con Santiago
+- **Nueva cuenta de GitHub**: el proyecto pasó de `santisarm0607/slotnova` a `santisarmmultimedia/slotnova` (rama `main`). Página publicada: https://santisarmmultimedia.github.io/slotnova/ (GitHub Pages, `main` / raíz). La cuenta antigua ya no es la oficial.
+- Archivos: solo `CONTEXTO.md`. El código no tenía enlaces a la cuenta antigua.
+- Pruebas: la página nueva abre y muestra la portada con la zona para subir el Excel.
+
 ### 2.0.0 · 31 de octubre de 2026 · Claude (Opus 5.5) con Santiago
 - **IA integrada para GitHub Pages**: nuevo `js/ia.js` (Claude Messages API `anthropic-version: 2026-10-21` con `anthropic-dangerous-direct-browser-access`, modelo por defecto `claude-opus-5-5` con `fallbacks: "default"` y beta `server-side-fallback-2026-07-01`; Gemini `generateContent`). Interruptor «Usar IA», diálogo «Configurar IA» (Claude o Gemini, clave propia, «Probar conexión», «Recordar»). `reglas.interpretarConIA` ahora usa `H.ia.completar` (se quitó la opción OpenAI).
 - **Asistente** (`js/asistente.js`): chat con 14 herramientas (`HERRAMIENTAS` en `app.js`): ver horario, generar, restricciones, cambio del archivo, renombrar, editar máximo de un docente, eventos, ausencia del día, jornada, mostrar, descargar, guardar. Modo local sin IA. Historial solo de agregar.
@@ -87,6 +92,8 @@ Aplicación web para el **reto Gnosoft** de la **Hackathon Colombia 5.0 Cúcuta*
 - **Auditor de métricas:** `.claude/skills/horaria-motor/scripts/auditar.js` (Node).
 
 ## 5. Publicar en GitHub Pages
+
+**Oficial:** repositorio https://github.com/santisarmmultimedia/slotnova · página https://santisarmmultimedia.github.io/slotnova/ (esta es la dirección que debe usar el QR).
 
 Subir la carpeta al repositorio (con `index.html` en la raíz) → Settings → Pages → Deploy from a branch → `main` / `/ (root)`. La dirección `https://<usuario>.github.io/<repositorio>/` es la que usa el QR. Desde `file://` el diálogo del QR pide esa dirección y la recuerda (`slotnova.urlPublica`). No subir claves de IA: cada usuario escribe la suya.
 
@@ -135,7 +142,7 @@ Subir la carpeta al repositorio (con `index.html` en la raíz) → Settings → 
 
 1. Probar con **claves reales** de Claude y de Gemini: asistente con herramientas de punta a punta, «Revisar cambio» con IA y «Probar conexión». Si la API rechaza `fallbacks: "default"` o la beta `server-side-fallback-2026-07-01` (error 400), quitarlas en `js/ia.js`. Si `gemini-3.6-flash` no existe en la cuenta, cambiar el modelo por defecto en `H.ia.PROVEEDORES`.
 2. En un equipo con Node: `node pruebas/prueba.js`, `prueba-humo.js` y `empaquetar.js` (genera `dist/` y el zip de entrega).
-3. Publicar en GitHub Pages y escanear el QR con un celular real; probar el dictado con micrófono en Chrome o Edge.
+3. ~~Publicar en GitHub Pages~~ (hecho: https://santisarmmultimedia.github.io/slotnova/). Escanear el QR con un celular real; probar el dictado con micrófono en Chrome o Edge.
 4. Revisión final con el agente `auditor-horaria` antes de entregar.
 5. Ideas: hoja de eventos en el Excel de resultados; guardar la conversación del asistente; inicio de sesión real integrado con Gnosoft; sincronizar «Mis horarios» entre equipos.
 
